@@ -1,0 +1,10 @@
+redis_address: redis.bharathnellutla.online
+mongodb_address: mongodb.bharathnellutla.online
+catalogue_address: catalogue.bharathnellutla.online
+mysql_address: mysql.bharathnellutla.online
+cart_address: cart.bharathnellutla.online
+user_address: user.bharathnellutla.online
+rabbitmq_address: rabbitmq.bharathnellutla.online
+payment_address: payment.bharathnellutla.online
+shipping_address: shipping.bharathnellutla.online
+userid: roboshop
