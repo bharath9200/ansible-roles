@@ -7,7 +7,7 @@
     state: stopped
   when:
     - "'mysqld.service' in ansible_facts.services"
-    - ansible_facts.services['m ysqld.service'].state == 'running'
+    - ansible_facts.services['mysqld.service'].state == 'running'
 
 - name: enable the default package
   ansible.builtin.command:

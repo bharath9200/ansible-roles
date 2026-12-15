@@ -15,7 +15,7 @@
     enabled: yes
 - name: create the roboshop user for rabbitmq server
   ansible.builtin.command:
-    cmd:  "rabbitmqctl add_user roboshop roboshop123"
+    cmd:  "rabbitmqctl add_user {{ rabbitmq_user }} {{ rabbitmq_password }}"
 - name: create the roboshop user for rabbitmq server
   ansible.builtin.command:
     cmd:  'rabbitmqctl set_permissions -p / roboshop ".*" ".*" ".*"'
