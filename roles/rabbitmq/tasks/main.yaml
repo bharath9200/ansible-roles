@@ -1,5 +1,5 @@
 - name: copy the rabbit mq repo file to remote server
-  ansible.builtin.template:
+  ansible.builtin.copy:
     src: rabbitmq.repo.j2
     dest: /etc/yum.repos.d/rabbitmq.repo
 - name: install rabbitmq packages
