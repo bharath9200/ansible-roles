@@ -1,5 +1,5 @@
 - name: push the repo file to remote host
-  ansible.builtin.replace:
+  ansible.builtin.copy:
     src: mongo.repo.j2
     dest: /etc/yum.repos.d/mongo.repo
 - name: install mongodb
@@ -15,4 +15,4 @@
   ansible.builtin.service:
     name: mongod
     state: started
-    enabled: true   
+    enabled: true 
