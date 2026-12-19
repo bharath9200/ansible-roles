@@ -1,5 +1,5 @@
 redis_address: redis.bharathnellutla.online
-mongodb_address: mongodb.bharathnellutla.online
+mongodb_address: localhost
 catalogue_address: catalogue.bharathnellutla.online
 mysql_address: mysql.bharathnellutla.online
 cart_address: cart.bharathnellutla.online
