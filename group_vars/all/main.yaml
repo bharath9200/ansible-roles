@@ -1,10 +1,18 @@
+#DATABASES
 redis_address: "roboshop-{{ env }}-redis.bharathnellutla.online"
 mongodb_address: "roboshop-{{ env }}-mongodb.bharathnellutla.online"
-catalogue_address: "roboshop-{{ env }}-catalogue.bharathnellutla.online"
 mysql_address: "roboshop-{{ env }}-mysql.bharathnellutla.online"
-cart_address: "roboshop-{{ env }}-cart.bharathnellutla.online"
-user_address: "roboshop-{{ env }}-user.bharathnellutla.online"
 rabbitmq_address: "roboshop-{{ env }}-rabbitmq.bharathnellutla.online"
-payment_address: "roboshop-{{ env }}-payment.bharathnellutla.online"
-shipping_address: "roboshop-{{ env }}-shipping.bharathnellutla.online"
+
+#BACKEND SERVERS
+catalogue_address: "catalogue.backend-alb-{{ env }}.bharathnellutla.online"
+cart_address: "cart.backend-alb-{{ env }}.bharathnellutla.online"
+user_address: "user.backend-alb-{{ env }}.bharathnellutla.online"
+payment_address: "payment.backend-alb-{{ env }}.bharathnellutla.online"
+shipping_address: "shipping.backend-alb-{{ env }}.bharathnellutla.online"
+
+#SYSTEM_USER
 userid: roboshop
+
+
+#catalogue.backend-alb-${var.env}.${var.domain_name}
