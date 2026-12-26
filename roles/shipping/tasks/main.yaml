@@ -41,8 +41,8 @@
 - name: Verify Maven version
   ansible.builtin.command:
     cmd: mvn -v
-    register: maven_version
-    changed_when: false
+  register: maven_version
+  changed_when: false
 
 - name: delete a folder /app it is used when you execute multiple time
   ansible.builtin.file:
