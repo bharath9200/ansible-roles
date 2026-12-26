@@ -6,8 +6,8 @@
     name: shipping
     state: stopped
     when:
-    - "'shipping.service' in ansible_facts.services"
-    - ansible_facts.services['shipping.service'].state == 'running'
+      - "'shipping.service' in ansible_facts.services"
+      - ansible_facts.services['shipping.service'].state == 'running'
 
 - name: enable maven package
   ansible.builtin.command:
