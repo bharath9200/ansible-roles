@@ -5,9 +5,9 @@
   ansible.builtin.service:
     name: shipping
     state: stopped
-    when:
-      - "'shipping.service' in ansible_facts.services"
-      - ansible_facts.services['shipping.service'].state == 'running'
+  when:
+    - "'shipping.service' in ansible_facts.services"
+    - ansible_facts.services['shipping.service'].state == 'running'
 
 - name: enable maven package
   ansible.builtin.command:
@@ -16,10 +16,10 @@
 - name: install maven and jdk packages
   ansible.builtin.dnf:
     name:
-        - maven
-        - java-25-openjdk-devel
-        - maven-openjdk25 # no need to update the java home path for jdk 25
-        - mysql
+      - maven
+      - java-25-openjdk-devel
+      - maven-openjdk25
+      - mysql
 - name: create a system user
   ansible.builtin.user:
     name: "{{ userid }}"
@@ -91,7 +91,7 @@
     src: shipping.service.j2
     dest: /etc/systemd/system/shipping.service
 - name: daemon reload, start and enable the user service
-  ansible.builtin.service:
+  ansible.builtin.systemd:
     name: shipping
     state: started
     enabled: yes
