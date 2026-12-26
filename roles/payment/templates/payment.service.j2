@@ -6,9 +6,9 @@ After=network-online.target
 User=roboshop
 WorkingDirectory=/app
 Environment=CART_HOST="{{ cart_address }}"
-Environment=CART_PORT=8080
+Environment=CART_PORT=80
 Environment=USER_HOST="{{ user_address }}"
-Environment=USER_PORT=8080
+Environment=USER_PORT=80
 Environment=AMQP_HOST="{{ rabbitmq_address }}"
 Environment=AMQP_USER="{{ payment_user }}"
 Environment=AMQP_PASS="{{ payment_password }}"

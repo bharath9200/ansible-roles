@@ -4,7 +4,7 @@ After=network-online.target
 
 [Service]
 User=roboshop
-Environment=CART_ENDPOINT="{{ cart_address }}":8080
+Environment=CART_ENDPOINT="{{ cart_address }}":80
 Environment=DB_HOST="{{ mysql_address }}"
 Environment=DB_USER="{{ shipping_username }}"
 Environment=DB_PASSWORD="{{ shipping_password }}"
