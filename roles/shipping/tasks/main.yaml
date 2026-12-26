@@ -79,11 +79,11 @@
     chdir: /app
 - name: load the schema to mysql server
   ansible.builtin.shell:
-    cmd: " mysql -h {{ mysql_address }} -uroot -pRoboshop@1 < /app/db/master-data.sql "
+    cmd: " mysql -h {{ mysql_address }} -uroot -pRoboShop@1 < /app/db/master-data.sql "
     chdir: /app
 - name: load the schema to mysql server
   ansible.builtin.shell:
-    cmd: " mysql -h {{ mysql_address }} -uroot -pRoboshop@1 < /app/db/app-user.sql "
+    cmd: " mysql -h {{ mysql_address }} -uroot -pRoboShop@1 < /app/db/app-user.sql "
     chdir: /app
 
 - name: copy the service to remote location
